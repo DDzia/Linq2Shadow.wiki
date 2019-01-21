@@ -1,5 +1,3 @@
-# Where operator
-
 <details><summary>Table of data for samples:</summary>
 <strong>[dbo].[tUsers]:</strong>
 <table>
