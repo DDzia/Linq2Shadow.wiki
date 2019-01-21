@@ -1,5 +1,3 @@
-# Operators support
-
 * [Where operator](https://github.com/DDzia/Linq2Shadow/wiki/Where-operator)
 
 ## Paging
