@@ -1,3 +1,4 @@
 ### Content
 * [Home](https://github.com/DDzia/Linq2Shadow/wiki)
 * [Operators support](https://github.com/DDzia/Linq2Shadow/wiki/Operators-support)
+  * [Where operator](https://github.com/DDzia/Linq2Shadow/wiki/Where-operator) 
